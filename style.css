@@ -1,0 +1,62 @@
+.title{
+  color: blue;
+  text-align: center;
+  border-style: dashed;
+  border-radius: 10px;
+  font-style: oblique;
+}
+#orderlist{
+  color: blueviolet;
+}
+#whitehackers h3 {
+  color: brown;
+}
+#whitehackers p{
+  color: blueviolet;
+  font-style:inherit;
+}
+#whitehackers img{
+  display: block;
+  margin: auto;
+}
+#blackhackers h3 {
+  color: brown;
+}
+#blackhackers p{
+  color: blueviolet;
+  font-style: inherit;
+}
+#blackhackers img{
+  display: block;
+  margin: auto;
+}
+#greyhackers h3{
+  color: brown;
+}
+#greyhackers p{
+  color: blueviolet;
+  font-style: inherit;
+}
+#greyhackers img{
+  display: block;
+  margin: auto;
+}
+#hackivist h3{
+  color: brown;
+}
+#hackivist p{
+  color: blueviolet;
+  font-style: inherit;
+}
+#hackivist img{
+  display: block;
+  margin: auto;
+}
+body{
+  background-color: black;
+}
+
+
+
+
+ 
